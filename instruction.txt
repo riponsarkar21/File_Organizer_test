@@ -1,0 +1,19 @@
+Setting up your Python environment:
+
+Open your terminal and type each command, press Enter after each step.
+
+Step 1: Create a virtual environment
+
+python -m venv venv
+
+
+Step 2 (optional): Set PowerShell execution policy
+
+Only do this if Step 3 gives an error.
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+
+
+Step 3: Activate the virtual environment
+
+.\venv\Scripts\activate
